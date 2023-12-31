@@ -2,7 +2,7 @@ Welcome to the Basics section of the Orkestra documentation. This section provid
 
 ## Table of Contents
 
-1. [Basic Directory Structure](#basic-directory-structure): Explore the default directory layout when you begin your project with the Orkestra skeleton.
+1. [Basic Directory Structure](2.1-‐-Basic-directory-structure): Explore the default directory layout when you begin your project with the Orkestra skeleton.
 
 2. [Configuration](#configuration): Understand how to configure your Orkestra application to tailor it to your specific requirements.
 
