@@ -166,15 +166,15 @@ use Orkestra\Services\Http\interfaces\RouterInterface;
 return function (RouterInterface $router): void {
 	$router->get('/user/{id}', function ($id) {
 		return 'User ID: ' . $id;
-	})->name('user');
+	})->setName('user');
 
 	$router->get('/user/{id}', function ($id) {
 		return 'User ID: ' . $id;
-	})->name('user');
+	})->setName('user');
 
 	$router->get('/user/{id}', function ($id) {
 		return 'User ID: ' . $id;
-	})->name('user');
+	})->setName('user');
 };
 ```
 
