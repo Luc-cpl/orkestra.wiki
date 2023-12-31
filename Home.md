@@ -2,16 +2,6 @@
 
 Welcome to the official documentation for Orkestra, a lightweight and highly extensible PHP framework designed to provide a flexible foundation for web development. This wiki serves as a comprehensive guide to help you understand and make the most of Orkestra's features.
 
-## Table of Contents
-
-1. [Introduction](#introduction)
-2. [Features](#features)
-3. [Getting Started](#getting-started)
-   - [Prerequisites](#prerequisites)
-   - [Installation](#installation)
-5. [Contributing](#contributing)
-6. [License](#license)
-
 ## Introduction
 
 Orkestra is a PHP framework that prioritizes flexibility, extensibility, and code quality. It empowers developers to build robust and scalable applications by providing a modular and organized structure.
