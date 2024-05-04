@@ -24,7 +24,7 @@ Orkestra is a PHP framework that prioritizes flexibility, extensibility, and cod
 
 Ensure that your system meets the following prerequisites:
 
-- PHP 8.1 or higher
+- PHP 8.2 or higher
 - Composer
 
 ### Installation
